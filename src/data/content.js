@@ -80,7 +80,7 @@ const content = {
     },
     {
       title: "Out-of-Office Plans",
-      text: "Let's find new places, get mildly lost, and debate directions like it's a competitive sport.",
+      text: "Let's find new places, get mildly lost, debate directions like it's a competitive sport—and you'll help me keep my trip-planning anxiety in check.",
       icon: "passport",
     },
     {
