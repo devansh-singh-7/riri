@@ -154,7 +154,7 @@ export default function Future({ nextSectionId = "finale" }) {
           transition={{ delay: 0.2 }}
           className="font-sans text-sm text-kuromi-lilac/75 text-center mb-6"
         >
-          Scroll down the road to see what&apos;s next for us ✨
+          Scroll down to see what&apos;s next for us ✨
         </motion.p>
 
         {/* ── Walking Chibi Duo (tap for high-five!) ───────── */}
@@ -325,7 +325,7 @@ export default function Future({ nextSectionId = "finale" }) {
           </motion.button>
 
           <span className="font-sans text-[11px] text-kuromi-lilac/50 italic">
-            almost at the end, big sis ✦
+            almost at the end, behen ✦
           </span>
         </motion.div>
       </div>

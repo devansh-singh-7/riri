@@ -154,12 +154,8 @@ function CertificateCard({ item }) {
         <span aria-hidden="true" className="absolute bottom-2 left-3 text-kuromi-lilac text-xs">✦</span>
         <span aria-hidden="true" className="absolute bottom-2 right-3 text-kuromi-lilac text-xs">✦</span>
 
-        <p className="text-[10px] font-sans font-bold tracking-[0.26em] uppercase text-kuromi-pink text-center mb-2">
-          Official Kuromi Seal of Approval
-        </p>
-
         <h3 className="font-display text-xl sm:text-2xl text-center text-white leading-snug mb-3">
-          Certified Best Friend / Big Sis:
+          Official Best Friend / Behen:
           <span className="block italic text-kuromi-lilac mt-1">
             Mataji
           </span>
@@ -377,7 +373,7 @@ export default function Grateful() {
           transition={{ delay: 0.2 }}
           className="font-sans text-sm text-kuromi-lilac/75 text-center mb-6"
         >
-          Tap the floating gifts &amp; stars in the sky to unwrap them ✨
+          Tap the floating gifts &amp; stars to unwrap them ✨
         </motion.p>
 
         {/* ── Progress tracker ────────────────────────────── */}
@@ -522,7 +518,7 @@ export default function Grateful() {
             >
               <p className="font-display italic text-base sm:text-lg text-white">
                 {content.gratefulBonus ||
-                  "thanks for being the best big sis/mataji ever ❤️✨"}
+                  "thanks for being the best behen/mataji ever ❤️✨"}
               </p>
             </motion.div>
           )}

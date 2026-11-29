@@ -27,12 +27,12 @@ const DEFAULT_PLACEHOLDERS = [
   {
     src: null,
     alt: "Us on the day we met",
-    caption: "The beginning of something chaotic and wonderful ❤️",
+    caption: "A little snapshot of our story. I'm lucky to have you as my big sis. ❤️",
   },
   {
     src: null,
     alt: "The aftermath",
-    caption: "We already knew there was no going back ✨",
+    caption: "Wishing you a birthday full of joy and memories worth keeping. ✨",
   },
 ];
 
@@ -41,20 +41,19 @@ const DEFAULT_PLACEHOLDERS = [
 //  ox    : horizontal offset from centre (px)
 //  oy    : vertical offset from top of container (px)
 const STACK_LAYOUTS = {
-  1: [{ tilt: -3,  ox: 0,   oy: 0  }],
+  1: [{ tilt: -3 }],
   2: [
-    { tilt: -7,  ox: -18, oy: 12 },
-    { tilt:  5,  ox:  18, oy: 0  },
+    { tilt: -4 },
+    { tilt:  4 },
   ],
   3: [
-    { tilt: -8,  ox: -26, oy: 14 },
-    { tilt:  1,  ox:  0,  oy: 0  },
-    { tilt:  7,  ox:  26, oy: 16 },
+    { tilt: -4 },
+    { tilt:  1 },
+    { tilt:  4 },
   ],
 };
 
 // ── Parallax travel range per card (px): [enter, exit] ───────
-const PARALLAX_RANGES = [[26, -26], [40, -14], [12, -40]];
 
 // ── Tape visual config per card index ───────────────────────
 const TAPE_SWATCHES = [
@@ -64,16 +63,21 @@ const TAPE_SWATCHES = [
 ];
 
 // Polaroid card dimensions (px) — fixed so we can calculate container height
-const CARD_W = 180;
-const CARD_PHOTO_H = CARD_W;    // square photo inside the card
+const CARD_W = 154;
 const CARD_STRIP_H = 48;        // white strip below the photo
-const CARD_PAD = 8;             // p-2 total (4 each side)
-const CARD_H = CARD_PHOTO_H + CARD_STRIP_H + CARD_PAD;   // ≈ 236 px
 
 // ─────────────────────────────────────────────────────────────
 //  PolaroidCard
 // ─────────────────────────────────────────────────────────────
-function PolaroidCard({ photo, layout, parallaxRange, scrollYProgress, zBase, tape }) {
+function PolaroidCard({
+  photo,
+  layout,
+  parallaxRange,
+  scrollYProgress,
+  zBase,
+  tape,
+  className = "",
+}) {
   const [flipped, setFlipped] = useState(false);
 
   // Scroll-driven vertical parallax (independent per card)
@@ -88,11 +92,8 @@ function PolaroidCard({ photo, layout, parallaxRange, scrollYProgress, zBase, ta
      * renders correctly regardless of card rotation.
      */
     <div
-      className="absolute"
+      className={`relative ${className}`}
       style={{
-        left: "50%",
-        marginLeft: layout.ox - CARD_W / 2,  // centre then offset
-        top: layout.oy,
         transform: `rotate(${layout.tilt}deg)`,
         transformOrigin: "bottom center",
         zIndex: flipped ? 30 : zBase,
@@ -167,11 +168,11 @@ function PolaroidCard({ photo, layout, parallaxRange, scrollYProgress, zBase, ta
 
             {/* White strip — polaroid label */}
             <p
-              className="mt-1.5 text-center text-[10px] text-gray-400
-                font-sans italic leading-tight truncate px-1"
-              style={{ height: CARD_STRIP_H - 20 }}
+              className="mt-1 text-center text-[9px] text-gray-400
+                font-sans italic leading-tight px-1 overflow-hidden"
+              style={{ height: CARD_STRIP_H - 12 }}
             >
-              {photo.alt ?? ""}
+              {photo.caption ?? ""}
             </p>
           </div>
 
@@ -221,22 +222,25 @@ function PhotoStack({ photos, scrollYProgress }) {
   const count   = Math.min(display.length, 3);
   const layouts = STACK_LAYOUTS[count] ?? STACK_LAYOUTS[1];
 
-  // Height: tallest card position + card height + parallax travel buffer
-  const maxOy  = Math.max(...layouts.map((l) => l.oy), 0);
-  const travel = Math.max(...PARALLAX_RANGES.map(([a]) => Math.abs(a)));
-  const containerH = CARD_H + maxOy + travel + 24;
-
   return (
-    <div className="relative mx-auto w-full" style={{ height: containerH }}>
+    <div
+      aria-label="Photo memories"
+      className="grid w-full grid-cols-2 justify-items-center gap-x-4 gap-y-7 px-1 pt-4 pb-5"
+    >
       {display.map((photo, i) => (
         <PolaroidCard
           key={i}
           photo={photo}
           layout={layouts[i]}
-          parallaxRange={PARALLAX_RANGES[i % PARALLAX_RANGES.length]}
+          parallaxRange={[0, 0]}
           scrollYProgress={scrollYProgress}
           zBase={i + 1}
           tape={TAPE_SWATCHES[i % TAPE_SWATCHES.length]}
+          className={
+            count % 2 === 1 && i === count - 1
+              ? "col-span-2 justify-self-center"
+              : ""
+          }
         />
       ))}
     </div>

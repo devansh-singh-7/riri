@@ -11,24 +11,24 @@ const content = {
 
   // ── First Met ─────────────────────────────────────────────
   firstMet: {
-    title: "The Lobby That Stuck",
+    title: "Four Years of Friendship",
     story:
-      "Call of Duty ke ek match mein mile the—bas teammates, nothing more. I thought we'd disappear from each other's friends list after the round.\n\nBut one post-game chat turned into a running commentary, then a hundred more. Ab tumhare bina lobby thodi khaali lagti hai. Unexpected plot twist, Mataji.",
+      "Four years of friendship, and somehow you've become the big sister I can learn from, laugh with, and count on. I'm so grateful to have you in my life.\n\nI hope your birthday reminds you how loved and appreciated you are, today and every day. Here's to another year of good memories together. Happy birthday, Mataji. ❤️",
     photos: [
       {
         src: "/images/cafe-selfie.webp",
-        alt: "A favorite moment together",
-        caption: "Ek queue se shuru hua, ab memories ki gallery bhar gayi ❤️",
+        alt: "A favourite moment together",
+        caption: "A snapshot of us, and a reminder how lucky I am to call you my big sis. ❤️",
       },
       {
         src: "/images/fries.webp",
         alt: "A snack break together",
-        caption: "Camera dekhte hi dono ka 'normal photo' mode activate ho jaata hai.",
+        caption: "One little photo, one lasting memory. Hope your birthday is just as joyful. ✨",
       },
       {
         src: "/images/icecream.webp",
         alt: "Ice cream and good company",
-        caption: "Ice cream, a camera roll, and no shortage of opinions.",
+        caption: "A keepsake from our friendship—and a reminder I'm grateful to have you in my corner. ❤️",
       },
     ],
     date: "Since Day 1",
@@ -49,7 +49,7 @@ const content = {
     },
     {
       title: "The 'Last One' Lie",
-      text: "Hum 'bas ek aur' bolke queue mein wapas aa jaate hain. Sleep schedule loses, we call it a win.",
+      text: "Hum 'bas ek aur' bolke queue mein wapas aa jaate hain. Sleep schedule loses, but we call it a win.",
       photo: "/images/icecream.webp",
     },
     {
@@ -59,7 +59,7 @@ const content = {
     },
     {
       title: "Crisis Management (Mostly)",
-      text: "Meri uljhi hui plans dekh ke pehle eyebrow raise, phir somehow solution bhi nikaal leti ho. Respect.",
+      text: "Mere uljhe plans dekh ke pehle eyebrow raise, phir somehow solution bhi nikaal leti ho. Respect.",
       photo: "/images/cafe-selfie.webp",
     },
     {
@@ -68,29 +68,24 @@ const content = {
       photo: null,
     },
   ],
-  gratefulBonus: "Big sis award goes to you—no appeals, no recounts ❤️",
+  gratefulBonus: "Behen award goes to you—no appeals, Mataji ❤️",
 
   // ── Future Dreams ─────────────────────────────────────────
   // Things you two are going to do / become.
   future: [
     {
-      title: "After-Hours Adventures",
-      text: "12:30 AM game nights, questionable strategies, and plans made with absolutely zero research.",
-      icon: "star",
-    },
-    {
-      title: "Out-of-Office Plans",
-      text: "Let's find new places, get mildly lost, debate directions like it's a competitive sport—and you'll help me keep my trip-planning anxiety in check.",
+      title: "Future Trip Adventures",
+      text: "Let's pick a new place, plan a chaotic snack itinerary, get mildly lost, aur collect photos we'll laugh at for years.",
       icon: "passport",
     },
     {
       title: "Jokes with No Context",
-      text: "More blurry photos, callbacks nobody else understands, and stories that need no explanation between us.",
+      text: "More blurry photos, callbacks nobody else understands, aur stories that need no explanation between us.",
       icon: "camera",
     },
     {
       title: "Lifetime Pass",
-      text: "You're stuck with me, Mataji—terms include surprise check-ins and truly terrible puns.",
+      text: "You're stuck with me, Mataji—terms include random check-ins and truly terrible puns.",
       icon: "sparkles",
     },
   ],
@@ -107,20 +102,37 @@ const content = {
 
   // ── "no" Button Escape Captions ───────────────────────────
   noCaptions: [
-    "not so fast",
-    "big sis says try again",
+    "arey, not so fast",
+    "behen, this button is fake 😌",
     "Kuromi saw that",
-    "arey, YES dabao",
-    "suspicious choice",
-    "Mataji, wrong answer",
+    "arey, YES dabao na",
+    "suspicious choice, Mataji 🤨",
+    "wrong answer! try again",
+    "leave NO alone, it's shy",
+    "it ran away and you still chose NO? wow",
+    "this button says: catch me if you can",
+    "nice try, par I'm faster 😼",
+    "Mataji please, just press YES",
+    "another try? you're seriously committed 😭",
+    "NO button just got its cardio in",
+    "arey, dodgeball champion nikla",
+    "mission failed successfully",
+    "bas karo yaar, YES is right here ❤️",
+    "catch me first, then we'll talk",
+    "this button might be smarter than you",
+    "you said NO and it ran away. iconic",
+    "okay, now you have to press YES hehe",
+    "Mataji, the system rejected that choice",
+    "one more attempt? full dedication",
+    "even NO knows this surprise is good",
+    "okay now maan bhi jao na ✨",
   ],
 
   // ── Easter Eggs ───────────────────────────────────────────
   easterEggs: {
     heroLine:
       "secret mil gaya—yeh chhota sa corner sirf tumhare naam.",
-    finaleSignoff:
-      "dil se, and with lots of love — happy birthday, Mataji.",
+    finaleSignoff: "dil se, with lots of love — happy birthday, Mataji.",
   },
 
   // ── Character Speech Lines ────────────────────────────────
@@ -136,13 +148,13 @@ const content = {
       "party mein milte hain—don't be late!",
     ],
     cupcakeMonster: [
-      "I'm not grumpy, I'm just waiting for cake.",
-      "that cherry is spoken for, thank you very much.",
-      "fine, you may have the first slice 🎂",
+      "I'm not grumpy, bas waiting for cake.",
+      "that cherry is spoken for, okay?",
+      "fine, you can have the first slice 🎂",
     ],
     riya: [
       "haan haan, main sun rahi hoon.",
-      "next trip: you pick the playlist.",
+      "next trip: tum pick the playlist.",
       "bas bas, ab cake kaato.",
     ],
     me: [
@@ -154,7 +166,7 @@ const content = {
 
   // ── Finale ────────────────────────────────────────────────
   finale:
-    "You have a talent for turning an ordinary day into a story we keep retelling. I hope this birthday starts a year full of those moments, plenty of good food, and the kind of surprises that beat even your best-laid plans. Khush raho hamesha, Mataji. Happy Birthday! ❤️🎂",
+    "You have a talent for turning an ordinary day into a story we keep retelling. I hope this birthday starts a year full of those moments, plenty of good food, aur surprises that beat even your best-laid plans. Khush raho hamesha, Mataji. Happy Birthday! ❤️🎂",
 };
 
 export default content;
