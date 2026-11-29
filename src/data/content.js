@@ -11,24 +11,24 @@ const content = {
 
   // ── First Met ─────────────────────────────────────────────
   firstMet: {
-    title: "How All This Started",
+    title: "The Lobby That Stuck",
     story:
-      "We literally met in a random game in Call of Duty. At first I thought u were just a random pass-by—ek aur temporary teammate.\n\nInstead we started annoying the hell out of each other, and somewhere in between all the bakchodi, u made me witness what a great friendship really is. Still idk how tf I bonded with u like this, par ab kuch ho nahi sakta.",
+      "Call of Duty ke ek match mein mile the—bas teammates, nothing more. I thought we'd disappear from each other's friends list after the round.\n\nBut one post-game chat turned into a running commentary, then a hundred more. Ab tumhare bina lobby thodi khaali lagti hai. Unexpected plot twist, Mataji.",
     photos: [
       {
         src: "/images/cafe-selfie.webp",
-        alt: "From randoms to this",
-        caption: "Started as two total strangers… ab dekho kahan aa gaye ❤️",
+        alt: "A favorite moment together",
+        caption: "Ek queue se shuru hua, ab memories ki gallery bhar gayi ❤️",
       },
       {
         src: "/images/fries.webp",
-        alt: "Just a pass-by?",
-        caption: "Thought u were just a random pass-by, par u showed me what real dosti looks like.",
+        alt: "A snack break together",
+        caption: "Camera dekhte hi dono ka 'normal photo' mode activate ho jaata hai.",
       },
       {
         src: "/images/icecream.webp",
-        alt: "Still don't know how",
-        caption: "Idk how tf I bonded with u, par ab jhelna hi padega Mataji.",
+        alt: "Ice cream and good company",
+        caption: "Ice cream, a camera roll, and no shortage of opinions.",
       },
     ],
     date: "Since Day 1",
@@ -38,123 +38,123 @@ const content = {
   // Each card: a small reason you're glad she exists.
   grateful: [
     {
-      title: "Your Top-Tier Bakchodi",
-      text: "Dimag thoda kam aur attitude zyada, par honestly that's why talking to u never gets boring. Ek din shaant nahi baith sakti.",
+      title: "Conversations That Wander",
+      text: "Ek topic se shuru hote hain, phir pata nahi kaise kisi aur hi kahani pe pahunch jaate hain. I love that.",
       photo: "/images/fries.webp",
     },
     {
-      title: "U Actually Listen",
-      text: "Roasting aside, jab kuch serious hota hai, u actually listen and care. Proper big sis energy when it matters.",
+      title: "No Fixing Required",
+      text: "When I need to talk, tum solutions thopne ke bajaye pehle sun leti ho. That kind of care stays with me.",
       photo: null,
     },
     {
-      title: "Annoying Each Other 24/7",
-      text: "Started from random game lobbies and now half my day goes in faltu ki baatein and roasting u for no reason.",
+      title: "The 'Last One' Lie",
+      text: "Hum 'bas ek aur' bolke queue mein wapas aa jaate hain. Sleep schedule loses, we call it a win.",
       photo: "/images/icecream.webp",
     },
     {
-      title: "Zero Fake Natak",
-      text: "Jo hai muh pe hai. No fake sweetness, no drama—just pure unfiltered Riya.",
+      title: "No Pretend Version",
+      text: "Jo sochti ho seedha bolti ho; tumhare saath guessing games ki zaroorat nahi.",
       photo: null,
     },
     {
-      title: "Always Having My Back",
-      text: "Chahe main kitni bhi dumb harkatein karu, u roast me first and still stand right there in my corner.",
+      title: "Crisis Management (Mostly)",
+      text: "Meri uljhi hui plans dekh ke pehle eyebrow raise, phir somehow solution bhi nikaal leti ho. Respect.",
       photo: "/images/cafe-selfie.webp",
     },
     {
-      title: "Strangers Se Forever",
-      text: "Still crazy how someone I barely knew turned into the person I actually trust with everything.",
+      title: "Family, By Choice",
+      text: "Kuch log aate hain aur apne aap ghar waale ban jaate hain. Tum bilkul waisi ho.",
       photo: null,
     },
   ],
-  gratefulBonus: "thanks for being the best big sis ever, Mataji ❤️",
+  gratefulBonus: "Big sis award goes to you—no appeals, no recounts ❤️",
 
   // ── Future Dreams ─────────────────────────────────────────
   // Things you two are going to do / become.
   future: [
     {
-      title: "More chaos together",
-      text: "Aur zyada bakchodi, 12:30 AM game nights, aur bina soche samjhe dumb plans.",
+      title: "After-Hours Adventures",
+      text: "12:30 AM game nights, questionable strategies, and plans made with absolutely zero research.",
       icon: "star",
     },
     {
-      title: "Trips we'll take",
-      text: "Discovering more places to finally become a sanyasi (aur raste mein 500 baar ladai karna).",
+      title: "Out-of-Office Plans",
+      text: "Let's find new places, get mildly lost, and debate directions like it's a competitive sport.",
       icon: "passport",
     },
     {
-      title: "Inside jokes still loading",
-      text: "Naye blurry photos aur aisi baatein jo kisi teesre ko kabhi samajh nahi aayengi.",
+      title: "Jokes with No Context",
+      text: "More blurry photos, callbacks nobody else understands, and stories that need no explanation between us.",
       icon: "camera",
     },
     {
-      title: "Me annoying you forever",
-      text: "Ab toh phas gayi ho Mataji. No refunds, no block button, lifetime jhelna padega.",
+      title: "Lifetime Pass",
+      text: "You're stuck with me, Mataji—terms include surprise check-ins and truly terrible puns.",
       icon: "sparkles",
     },
   ],
 
   // ── Dodge Captions ────────────────────────────────────────
   dodgeCaptions: [
-    "zero braincells",
-    "full bakchodi",
-    "always annoying",
-    "certified Mataji",
-    "overthinking queen",
-    "Kuromi energy",
+    "respawn pending",
+    "plot twist pending",
+    "lag spike legend",
+    "queen of side quests",
+    "dramatic exit",
+    "Kuromi-approved",
   ],
 
   // ── "no" Button Escape Captions ───────────────────────────
   noCaptions: [
-    "pls",
-    "big sis would never",
-    "Kuromi is judging u",
-    "chup chap YES dabao",
-    "wrong button",
-    "wrong button, Mataji",
+    "not so fast",
+    "big sis says try again",
+    "Kuromi saw that",
+    "arey, YES dabao",
+    "suspicious choice",
+    "Mataji, wrong answer",
   ],
 
   // ── Easter Eggs ───────────────────────────────────────────
   easterEggs: {
     heroLine:
-      "mil gaya secret. yeh poori site tere liye hai.",
+      "secret mil gaya—yeh chhota sa corner sirf tumhare naam.",
     finaleSignoff:
-      "always grateful for you — P.S. happy birthday, Mataji.",
+      "dil se, and with lots of love — happy birthday, Mataji.",
   },
 
   // ── Character Speech Lines ────────────────────────────────
   characterLines: {
     skully: [
-      "boo!! chalo birthday celebrate karein ✨",
-      "yeh bow sirf aesthetics ke liye hai.",
-      "happy birthday Mataji! ❤️",
+      "psst... cake pe nazar hai meri ✨",
+      "bow theek hai? took me all morning.",
+      "birthday mode: ON, Mataji! ❤️",
     ],
     batBuddy: [
-      "flap flap! neend aa rahi hai par party pehle.",
-      "don't click no, warna main ud jaunga!",
-      "12:30 AM game nights squad reporting in.",
+      "wings ready, party pending!",
+      "NO pe click? Main ud ke button chhupa dunga!",
+      "party mein milte hain—don't be late!",
     ],
     cupcakeMonster: [
-      "main grumpy hoon par cake toh banta hai.",
-      "cherry ko haath mat lagana pls.",
-      "ok fine, happy birthday Riya 🎂",
+      "I'm not grumpy, I'm just waiting for cake.",
+      "that cherry is spoken for, thank you very much.",
+      "fine, you may have the first slice 🎂",
     ],
     riya: [
-      "haan haan, mujhe sab pata hai.",
-      "ek aur trip plan karein kya?",
-      "ab zyada emotional mat ho.",
+      "haan haan, main sun rahi hoon.",
+      "next trip: you pick the playlist.",
+      "bas bas, ab cake kaato.",
     ],
     me: [
-      "still don't know how I bonded with u lol.",
-      "forever annoying u, no refunds.",
-      "thank u for always having my back ❤️",
+      "co-op partner for life (you still pick the map).",
+      "officially your unpaid hype squad.",
+      "your support system, even when I pretend I don't need one ❤️",
     ],
   },
 
   // ── Finale ────────────────────────────────────────────────
   finale:
-    "thank you for always having my back, for every laugh we've shared, and for being someone I can always count on no matter what. You deserve all the happiness in the world—khush raho hamesha, and may this year bring everything your heart wishes for. Happy Birthday, Riya ❤️🎂",
+    "You have a talent for turning an ordinary day into a story we keep retelling. I hope this birthday starts a year full of those moments, plenty of good food, and the kind of surprises that beat even your best-laid plans. Khush raho hamesha, Mataji. Happy Birthday! ❤️🎂",
 };
 
 export default content;
