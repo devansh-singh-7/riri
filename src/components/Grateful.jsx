@@ -522,7 +522,7 @@ export default function Grateful() {
             >
               <p className="font-display italic text-base sm:text-lg text-white">
                 {content.gratefulBonus ||
-                  "thanks for being the best big sis/mataji ever 🖤✨"}
+                  "thanks for being the best big sis/mataji ever ❤️✨"}
               </p>
             </motion.div>
           )}

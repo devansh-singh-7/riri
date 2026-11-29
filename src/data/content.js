@@ -7,7 +7,7 @@ const content = {
   // ── Meta ──────────────────────────────────────────────────
   name: "Riya",
 
-  birthdayMessage: "Happy Birthday, Riya 🖤",
+  birthdayMessage: "Happy Birthday, Riya ❤️",
 
   // ── First Met ─────────────────────────────────────────────
   firstMet: {
@@ -18,7 +18,7 @@ const content = {
       {
         src: "/images/cafe-selfie.webp",
         alt: "From randoms to this",
-        caption: "Started as two total strangers… ab dekho kahan aa gaye 🖤",
+        caption: "Started as two total strangers… ab dekho kahan aa gaye ❤️",
       },
       {
         src: "/images/fries.webp",
@@ -68,14 +68,14 @@ const content = {
       photo: null,
     },
   ],
-  gratefulBonus: "thanks for being the best big sis ever, Mataji 🖤",
+  gratefulBonus: "thanks for being the best big sis ever, Mataji ❤️",
 
   // ── Future Dreams ─────────────────────────────────────────
   // Things you two are going to do / become.
   future: [
     {
       title: "More chaos together",
-      text: "Aur zyada bakchodi, 2 AM calls, aur bina soche samjhe dumb plans.",
+      text: "Aur zyada bakchodi, 12:30 AM game nights, aur bina soche samjhe dumb plans.",
       icon: "star",
     },
     {
@@ -123,9 +123,38 @@ const content = {
       "always grateful for you — P.S. happy birthday, Mataji.",
   },
 
+  // ── Character Speech Lines ────────────────────────────────
+  characterLines: {
+    skully: [
+      "boo!! chalo birthday celebrate karein ✨",
+      "yeh bow sirf aesthetics ke liye hai.",
+      "happy birthday Mataji! ❤️",
+    ],
+    batBuddy: [
+      "flap flap! neend aa rahi hai par party pehle.",
+      "don't click no, warna main ud jaunga!",
+      "12:30 AM game nights squad reporting in.",
+    ],
+    cupcakeMonster: [
+      "main grumpy hoon par cake toh banta hai.",
+      "cherry ko haath mat lagana pls.",
+      "ok fine, happy birthday Riya 🎂",
+    ],
+    riya: [
+      "haan haan, mujhe sab pata hai.",
+      "ek aur trip plan karein kya?",
+      "ab zyada emotional mat ho.",
+    ],
+    me: [
+      "still don't know how I bonded with u lol.",
+      "forever annoying u, no refunds.",
+      "thank u for always having my back ❤️",
+    ],
+  },
+
   // ── Finale ────────────────────────────────────────────────
   finale:
-    "thank you for always having my back, for every laugh we've shared, and for being someone I can always count on no matter what. You deserve all the happiness in the world—khush raho hamesha, and may this year bring everything your heart wishes for. Happy Birthday, Riya 🖤🎂",
+    "thank you for always having my back, for every laugh we've shared, and for being someone I can always count on no matter what. You deserve all the happiness in the world—khush raho hamesha, and may this year bring everything your heart wishes for. Happy Birthday, Riya ❤️🎂",
 };
 
 export default content;

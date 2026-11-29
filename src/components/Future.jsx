@@ -11,10 +11,11 @@
 //  • Mobile-first (390 px), playful and sisterly tone.
 // ─────────────────────────────────────────────────────────────
 
-import { motion, useScroll } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { useLenis } from "../context/LenisContext";
 import content from "../data/content";
+import { ChibiDuo } from "./characters";
 
 // ── Cute Milestone Icons (no hearts) ─────────────────────────
 function MilestoneIcon({ name }) {
@@ -102,6 +103,9 @@ export default function Future({ nextSectionId = "finale" }) {
     offset: ["start 78%", "end 72%"],
   });
 
+  // Walking duo moves gently across the road as you scroll
+  const duoX = useTransform(scrollYProgress, [0, 0.5, 1], [-18, 18, 0]);
+
   const handleGateClick = () => {
     const lenis = lenisRef?.current;
     if (lenis) {
@@ -148,10 +152,21 @@ export default function Future({ nextSectionId = "finale" }) {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
-          className="font-sans text-sm text-kuromi-lilac/75 text-center mb-12"
+          className="font-sans text-sm text-kuromi-lilac/75 text-center mb-6"
         >
           Scroll down the road to see what&apos;s next for us ✨
         </motion.p>
+
+        {/* ── Walking Chibi Duo (tap for high-five!) ───────── */}
+        <motion.div
+          style={{ x: duoX }}
+          className="flex flex-col items-center mb-8"
+        >
+          <ChibiDuo size={92} carryingGift walking />
+          <span className="text-[11px] font-sans text-kuromi-lilac/55 italic mt-1">
+            tap us for a high-five ✦
+          </span>
+        </motion.div>
 
         {/* ── Winding road + milestone stops ──────────────── */}
         <div ref={pathAreaRef} className="relative py-4">

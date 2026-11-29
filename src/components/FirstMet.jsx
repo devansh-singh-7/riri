@@ -27,7 +27,7 @@ const DEFAULT_PLACEHOLDERS = [
   {
     src: null,
     alt: "Us on the day we met",
-    caption: "The beginning of something chaotic and wonderful 🖤",
+    caption: "The beginning of something chaotic and wonderful ❤️",
   },
   {
     src: null,

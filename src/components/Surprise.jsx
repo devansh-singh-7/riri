@@ -156,7 +156,7 @@ export default function Surprise({ onReady, nextSectionId = "main-content" }) {
                 "radial-gradient(circle at 50% 50%, #ff4fa340 0%, transparent 70%)",
             }}
           />
-          YESSS 🖤
+          YESSS ❤️
         </motion.button>
       </motion.div>
 

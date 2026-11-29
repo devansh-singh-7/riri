@@ -2,7 +2,7 @@
 import { useCallback } from "react";
 import { LenisProvider } from "./context/LenisContext";
 import { useScrollLock } from "./hooks/useScrollLock";
-import FloatingDecor from "./components/FloatingDecor";
+import Background from "./components/Background";
 import Surprise from "./components/Surprise";
 import FirstMet from "./components/FirstMet";
 import Grateful from "./components/Grateful";
@@ -15,10 +15,10 @@ export default function App() {
 
   return (
     <LenisProvider locked={locked}>
-      {/* ── Persistent drifting background ─────────────────── */}
-      <FloatingDecor count={20} />
+      {/* ── Persistent reactive sky & parallax background ──── */}
+      <Background />
 
-      <main className="relative bg-kuromi-black">
+      <main className="relative">
         {/* Gate slide */}
         <Surprise onReady={unlock} nextSectionId="first-met" />
 
